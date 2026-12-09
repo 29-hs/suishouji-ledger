@@ -1,0 +1,14 @@
+android/suishouji.jks
+*.jks
+*.keystore
+build/
+*.class
+*.jar
+*.apk
+!dist/*.apk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+__pycache__/
